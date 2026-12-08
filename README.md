@@ -1,9 +1,9 @@
 # mymalloc — o'z xotira ajratgichim (C tili)
 
 **Fan:** Operatsion tizimlar
-**Topshiriq:** 4-topshiriq (erkin mavzu)
-**Talaba:** Familiya Ism
-**Guruh:** SRM002-2
+**Topshiriq:** 4-topshiriq:mymalloc — o'z xotira ajratgichim
+**Talaba:** Qurbonmurodov Behruz 
+**Guruh:** SRM003-2 
 
 ## Tavsif
 
