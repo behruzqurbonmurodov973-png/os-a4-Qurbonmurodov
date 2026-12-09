@@ -112,5 +112,5 @@ os-a4-mymalloc/
 - [ ] Next-fit strategiyasi va uchala strategiyani solishtirish jadvali
 - [ ] Buyruqlar faylidan ishga tushirish (`./mymalloc < senariy.txt`)
 - [ ] Ichki fragmentatsiya statistikasi
-
-| 10 | Qurbonmurodov Behruz | SRM003-2 | mymalloc — o'z xotira ajratgichim | https://github.com/behruzqurbonmurodov973-png/os-a4-Qurbonmurodov
+      
+| 10 | Qurbonmurodov Behruz | SRM003-2 | mymalloc (xotira ajratgich) | https://github.com/behruzqurbonmurodov973-png/os-a4-Qurbonmurodov |
