@@ -97,7 +97,7 @@ masofasi, `Hajm` esa foydali qism hajmi.
 
 ## Fayllar
 
-```
+``
 os-a4-mymalloc/
 ├── mymalloc.h   # ajratgich interfeysi
 ├── mymalloc.c   # ajratgich realizatsiyasi
